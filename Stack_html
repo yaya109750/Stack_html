@@ -1,0 +1,28 @@
+Create a simple mobile web game using HTML, CSS, and JavaScript.
+
+Game concept:
+A minimalistic stacking game called "One Second Tower".
+
+Game mechanics:
+- A block moves horizontally at the top of the screen.
+- Every 1 second, the player can tap the screen to drop the block.
+- The block stacks on top of the previous one.
+- If the block is not perfectly aligned, the overhanging part is cut off.
+- The next block becomes smaller based on the overlap.
+- If there is no overlap, the game ends.
+
+Features:
+- Smooth animation using requestAnimationFrame
+- Simple tap/click input
+- Score increases by 1 for each successful placement
+- Display "Perfect!" when the block is aligned almost perfectly
+- Increasing speed as the player progresses
+
+UI:
+- Minimal design
+- Centered tower
+- Score at the top
+- "Tap to Drop" text at the bottom
+- Soft color palette
+
+Make the code clean and beginner-friendly, all in one HTML file.
